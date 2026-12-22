@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Rubies Display";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/seunfig/rubies-display-font@93c6ab7/fonts/static/RubiesDisplay-Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Rubies Display";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/seunfig/rubies-display-font@93c6ab7/fonts/static/RubiesDisplay-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Rubies Display";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/seunfig/rubies-display-font@93c6ab7/fonts/static/RubiesDisplay-Medium.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Rubies Display";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/seunfig/rubies-display-font@93c6ab7/fonts/static/RubiesDisplay-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Rubies Display";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/seunfig/rubies-display-font@93c6ab7/fonts/static/RubiesDisplay-Bold.ttf") format("truetype");
+}
