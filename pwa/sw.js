@@ -7,7 +7,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (request.mode === 'navigate') { event.respondWith(fetch(request).catch(() => caches.match(OFFLINE))); return; }
+  if (request.mode === 'navigate') { event.respondWith(fetch(request).catch(async () => { const offline = await caches.match(OFFLINE); return new Response(await offline.text(), {headers: {'Content-Type': 'text/html; charset=utf-8'}}); })); return; }
   if (!url.pathname.startsWith('/pwa/') || !['image', 'font', 'style'].includes(request.destination)) return;
   event.respondWith(caches.match(request).then(cached => cached || fetch(request).then(response => { if (response.ok) { const copy = response.clone(); caches.open(CACHE).then(cache => cache.put(request, copy)); } return response; })));
 });
